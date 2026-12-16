@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\geometry{margin=2.4cm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Research Brief: [Concise Title]}
+\author{Autonomous Astra Research Team}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Two to four crisp sentences: what was proved, constructed, or ruled out, and why it matters. No filler.
+\end{abstract}
+
+\section{Main Result or Obstruction}
+
+\begin{theorem}[Exact Scope]
+State the main result with complete, explicit hypotheses. Clearly label as \emph{Conjecture} or \emph{Conditional} if any step remains open.
+\end{theorem}
+
+\section{Key Mechanism / Proof Architecture}
+Give the cleanest conceptual outline of why the result holds (or why an approach fails). Point to full step-by-step derivations in \texttt{board/proofs/}.
+
+\section{Verification Status \& Open Gaps}
+\begin{itemize}
+  \item \textbf{Verified:} List every step checked analytically or computationally.
+  \item \textbf{Open / Conditional:} State every remaining lemma gap or assumption bluntly.
+  \item \textbf{Ruled Out:} Reference any dead ends moved to \texttt{board/GRAVEYARD.md}.
+\end{itemize}
+
+\section{Highest-Leverage Next Step}
+One to two concrete options for the next round of the 6-agent team (or one decision requested from the researcher).
+
+\end{document}
